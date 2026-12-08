@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Chauhan | Beginner Developer Ecosystem Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <span>Aditya Chauhan</span>
+      </a>
+      <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navLinks">
+        Menu
+      </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#linux-lab">Linux</a></li>
+        <li><a href="#shell-lab">Shell</a></li>
+        <li><a href="#api-lab">API</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="hero-inner">
+      <img src="assets/images/dev-emblem.svg" alt="Developer Emblem" class="hero-emblem" />
+      <h1>Aditya Chauhan</h1>
+      <p class="hero-subtitle">
+        Beginner Developer Ecosystem Portfolio &bull; BCA 1st Semester (2026–2027)<br />
+        K.R. Mangalam University, Gurugram &bull; Roll No: 2601060109
+      </p>
+      <div class="hero-actions">
+        <a href="Portfolio/resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          Download Resume (PDF)
+        </a>
+        <a href="https://github.com/adityachauhan5508" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          GitHub Profile
+        </a>
+        <a href="https://www.linkedin.com/in/aditya-chauhan-1bb0412b4" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+          LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="card-section">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am <strong>Aditya Chauhan</strong>, a first-semester Bachelor of Computer Applications (BCA)
+        student at K.R. Mangalam University in Gurugram, India. I am building my technical foundation in
+        HTML, CSS, Python (Beginner), Linux command-line administration, Bash scripting, and Git/GitHub workflows.
+      </p>
+      <p>
+        This portfolio brings together my Semester 1 capstone modules—covering Linux system profiling,
+        shell automation, REST API integration in Python, and a structured learning roadmap.
+      </p>
+    </section>
+
+    <section id="education" class="card-section">
+      <h2>Education</h2>
+      <div class="sub-card">
+        <h3>Bachelor of Computer Applications (BCA) — 1st Semester</h3>
+        <ul class="meta-list">
+          <li><strong>University:</strong> K.R. Mangalam University, Gurugram, India</li>
+          <li><strong>Academic Session:</strong> 2026–2027</li>
+          <li><strong>Roll Number:</strong> 2601060109</li>
+          <li><strong>Host Environment:</strong> Windows 11 with Ubuntu 26.04.1 LTS (WSL2)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="card-section">
+      <h2>Technical Skills</h2>
+      <div class="badges">
+        <span class="badge">HTML</span>
+        <span class="badge">CSS</span>
+        <span class="badge">Python (Beginner)</span>
+        <span class="badge badge-purple">Linux CLI (Ubuntu WSL2)</span>
+        <span class="badge badge-purple">Bash Scripting</span>
+        <span class="badge">Git &amp; GitHub</span>
+        <span class="badge">REST APIs (requests)</span>
+        <span class="badge badge-purple">Markdown Documentation</span>
+      </div>
+    </section>
+
+    <section id="projects" class="card-section">
+      <h2>Projects</h2>
+      <div class="sub-card">
+        <h3>Beginner Developer Ecosystem Portfolio (DeveloperPortfolio)</h3>
+        <p>
+          Personal academic capstone repository integrating Linux command documentation, Bash system
+          and backup scripts, a Python GitHub REST API client, a one-page ATS resume, and this responsive website.
+        </p>
+        <a href="https://github.com/adityachauhan5508/DeveloperPortfolio" class="link-inline" target="_blank" rel="noopener noreferrer">
+          View Repository on GitHub &rarr;
+        </a>
+      </div>
+    </section>
+
+    <section id="linux-lab" class="card-section">
+      <h2>Linux Lab (Q1 / CO1)</h2>
+      <p>
+        Explored 22 essential Linux commands (<code>pwd</code>, <code>ls -la</code>, <code>grep</code>,
+        <code>find</code>, <code>df -h</code>, <code>free -h</code>, <code>ps</code>, <code>top</code>,
+        <code>ip addr</code>, and more) and profiled hardware specs inside Ubuntu 26.04.1 LTS on WSL2.
+      </p>
+      <div class="grid-2">
+        <div class="sub-card">
+          <h3>System Profile</h3>
+          <p>Hardware, OS/kernel details, and binary number conversion exercises.</p>
+          <a href="Linux/system_profile.md" class="link-inline">Open system_profile.md &rarr;</a>
+        </div>
+        <div class="sub-card">
+          <h3>Command Reference &amp; Outputs</h3>
+          <p>Complete syntax guide and genuine Ubuntu WSL2 command outputs.</p>
+          <a href="Linux/linux_documentation.md" class="link-inline">Open linux_documentation.md &rarr;</a>
+          &nbsp;&bull;&nbsp;
+          <a href="Linux/commands_output.txt" class="link-inline">commands_output.txt</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="shell-lab" class="card-section">
+      <h2>Shell Scripting Lab (Q2 / CO2)</h2>
+      <p>Two tested Bash scripts written with comments, error handling, and executable permissions.</p>
+      <div class="grid-2">
+        <div class="sub-card">
+          <h3>sysinfo.sh</h3>
+          <p>Reports current username, hostname, OS, kernel, date/time, working directory, memory, and disk usage.</p>
+          <pre class="code-snippet">./ShellScripts/sysinfo.sh</pre>
+          <a href="ShellScripts/sysinfo.sh" class="link-inline">View sysinfo.sh &rarr;</a>
+        </div>
+        <div class="sub-card">
+          <h3>backup.sh</h3>
+          <p>Creates timestamped directory backups, auto-creates the target folder, and validates missing paths.</p>
+          <pre class="code-snippet">./ShellScripts/backup.sh ./Linux ./backups</pre>
+          <a href="ShellScripts/backup.sh" class="link-inline">View backup.sh &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="api-lab" class="card-section">
+      <h2>Python API Lab (Q3 / CO3)</h2>
+      <p>
+        Built <code>API/github_profile.py</code> using Python's <code>requests</code> library to query
+        <code>https://api.github.com/users/adityachauhan5508</code>, handle HTTP/network exceptions,
+        and export live JSON to <code>API/github_profile.json</code>.
+      </p>
+      <div class="sub-card">
+        <h3>Live GitHub API Snapshot</h3>
+        <p id="github-api-preview">
+          <strong>Username:</strong> adityachauhan5508 &nbsp;|&nbsp;
+          <strong>Public Repos:</strong> 14 &nbsp;|&nbsp;
+          <strong>Followers:</strong> 0 &nbsp;|&nbsp;
+          <strong>Following:</strong> 0
+        </p>
+        <a href="API/github_profile.py" class="link-inline">github_profile.py</a> &nbsp;&bull;&nbsp;
+        <a href="API/github_profile.json" class="link-inline">github_profile.json</a> &nbsp;&bull;&nbsp;
+        <a href="API/api_summary.md" class="link-inline">api_summary.md</a>
+      </div>
+    </section>
+
+    <section id="roadmap" class="card-section">
+      <h2>Learning Roadmap (Q4 / CO4)</h2>
+      <p>A 6-stage progression from BCA Semester 1 fundamentals to career readiness.</p>
+      <div class="roadmap-list">
+        <div class="sub-card">
+          <h3>1. Programming Fundamentals</h3>
+          <p>Python, C programming, algorithmic problem solving, and basic data structures.</p>
+        </div>
+        <div class="sub-card">
+          <h3>2. Web Development</h3>
+          <p>Semantic HTML5, modern CSS3, JavaScript DOM/APIs, and responsive design.</p>
+        </div>
+        <div class="sub-card">
+          <h3>3. CS Foundations</h3>
+          <p>DSA, Operating Systems, DBMS, Computer Networks, and OOP concepts.</p>
+        </div>
+        <div class="sub-card">
+          <h3>4. Development Tools</h3>
+          <p>Git, GitHub, Linux CLI, REST APIs, and SQL querying.</p>
+        </div>
+        <div class="sub-card">
+          <h3>5. Advanced Development</h3>
+          <p>Backend APIs, databases, software engineering, automated testing, and deployment.</p>
+        </div>
+        <div class="sub-card">
+          <h3>6. Career Preparation</h3>
+          <p>Capstone projects, DSA practice, internships, ATS resume, and technical interviews.</p>
+        </div>
+      </div>
+      <p style="margin-top: 0.9rem;">
+        <a href="Portfolio/learning_roadmap.md" class="link-inline">Read full learning_roadmap.md &rarr;</a>
+      </p>
+    </section>
+
+    <section id="resume" class="card-section">
+      <h2>Resume</h2>
+      <p>
+        Download or view my one-page, ATS-friendly BCA Semester 1 resume in PDF format.
+      </p>
+      <a href="Portfolio/resume.pdf" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+        Open / Download Resume (PDF)
+      </a>
+    </section>
+
+    <section id="github" class="card-section">
+      <h2>GitHub</h2>
+      <p>
+        Explore my repositories, scripts, and academic code on GitHub.
+      </p>
+      <a href="https://github.com/adityachauhan5508" class="link-inline" target="_blank" rel="noopener noreferrer">
+        https://github.com/adityachauhan5508 &rarr;
+      </a>
+    </section>
+
+    <section id="linkedin" class="card-section">
+      <h2>LinkedIn</h2>
+      <p>
+        Connect with me professionally and view my academic journey on LinkedIn.
+      </p>
+      <a href="https://www.linkedin.com/in/aditya-chauhan-1bb0412b4" class="link-inline" target="_blank" rel="noopener noreferrer">
+        https://www.linkedin.com/in/aditya-chauhan-1bb0412b4 &rarr;
+      </a>
+      &nbsp;&bull;&nbsp;
+      <a href="Portfolio/linkedin_profile.md" class="link-inline">LinkedIn Profile Plan</a>
+    </section>
+
+    <section id="contact" class="card-section">
+      <h2>Contact</h2>
+      <ul class="meta-list">
+        <li><strong>Email:</strong> <a href="mailto:adityachauhan5508@gmail.com" class="link-inline">adityachauhan5508@gmail.com</a></li>
+        <li><strong>Location:</strong> Gurugram, India</li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/adityachauhan5508" class="link-inline" target="_blank" rel="noopener noreferrer">adityachauhan5508</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aditya-chauhan-1bb0412b4" class="link-inline" target="_blank" rel="noopener noreferrer">aditya-chauhan-1bb0412b4</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aditya Chauhan &bull; K.R. Mangalam University &bull; BCA 1st Semester (Roll No: 2601060109)</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
