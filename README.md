@@ -3,7 +3,7 @@
 **Author:** Aditya Chauhan | **Roll No:** `2601060109`  
 **Program:** Bachelor of Computer Applications (BCA) — 1st Semester (Session 2026–2027)  
 **University:** K.R. Mangalam University, Gurugram, India  
-**GitHub:** https://github.com/adityachauhan5508  
+**GitHub:** https://github.com/adityachauhan5508/Developer-portfolio-capstone-project-  
 **LinkedIn:** https://www.linkedin.com/in/aditya-chauhan-1bb0412b4
 
 ---
@@ -173,7 +173,7 @@ Personal terminal and browser screenshots are organized under [`Screenshots/`](.
 - `Screenshots/GitHub/`
 - `Screenshots/LinkedIn/`
 
-See [`Screenshots/README.md`](./Screenshots/README.md) for the exact checklist of personal screenshots to capture on Windows 11.
+See [`Screenshots/README.md`](./Screenshots/README.md) for the evidence index. Linux, shell-script, API, Git push, and GitHub repository screenshots are included; a LinkedIn profile screenshot remains optional evidence to add if required.
 
 ---
 
@@ -184,7 +184,7 @@ See [`Screenshots/README.md`](./Screenshots/README.md) for the exact checklist o
   python -m http.server 8000
   ```
   Then visit `http://localhost:8000`.
-- **GitHub Pages (after pushing to GitHub):** Enable Pages in **Settings → Pages → Deploy from branch (`main` / root)** to publish at `https://adityachauhan5508.github.io/DeveloperPortfolio/`.
+- **GitHub Pages (optional):** To publish this repository as a website, enable Pages in **Settings → Pages → Deploy from branch (`main` / root)**. GitHub Pages must be enabled separately.
 
 ---
 
@@ -193,7 +193,7 @@ See [`Screenshots/README.md`](./Screenshots/README.md) for the exact checklist o
 **Aditya Chauhan**  
 BCA 1st Semester (`2601060109`) — K.R. Mangalam University, Gurugram  
 - Email: `adityachauhan5508@gmail.com`  
-- GitHub: https://github.com/adityachauhan5508  
+- GitHub: https://github.com/adityachauhan5508/Developer-portfolio-capstone-project-  
 - LinkedIn: https://www.linkedin.com/in/aditya-chauhan-1bb0412b4
 
 ## Supporting screenshots
